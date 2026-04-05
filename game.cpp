@@ -51,7 +51,7 @@ void puzzleMath();
 void puzzleRiddle();
 void clueInventory();
 void accuseKiller();
-void adminaccess();
+void adminAccess();
 
 // Declaring arrays & STL vectors
 string CLUE_RECORD[] = { "Past Records" , "Club Ledger" , "Audio Recorder" };
@@ -848,8 +848,8 @@ void accuseKiller()
 	cout << "--------------------------------------------------" << endl;
 }
 
-//Unlocks all clues
-void adminaccess()
+// This function unlocks all clues. Useful for debugging or testing purposes.
+void adminAccess()
 {
 	cout << "Welcome [ADMIN]. All access has been given." << endl;
 	cout << "\n'clueFiles_found': UNLOCKED\n'clueFiles_solved': UNLOCKED\n'clueLedger_found': UNLOCKED\n'clueLedger_solved': UNLOCKED\n'clueRecorder_found': UNLOCKED\n'clueRecorder_found': UNLOCKED" << endl;
@@ -1010,7 +1010,7 @@ int main()
 			return 0;
 
 		case 123456789:
-			adminaccess();
+			adminAccess();
 			break;
 
 		default:
